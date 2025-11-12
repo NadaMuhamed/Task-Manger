@@ -1,0 +1,32 @@
+{
+  "name": "todo-task",
+  "version": "1.0.0",
+  "description": "Professional Task Management CLI with client tracking",
+  "main": "todo.js",
+  "bin": {
+    "task": "./todo.js"
+  },
+  "scripts": {
+    "help": "node todo.js help",
+    "list": "node todo.js list",
+    "list:completed": "node todo.js completed",
+    "list:pending": "node todo.js pending", 
+    "list:progress": "node todo.js progress",
+    "task:add": "node todo.js add",
+    "task:remove": "node todo.js remove",
+    "task:edit": "node todo.js edit",
+    "task:status": "node todo.js status",
+    "report:income": "node todo.js income",
+    "search": "node todo.js search",
+    "due": "node todo.js due"
+},
+  "keywords": [
+    "task",
+    "cli",
+    "project-management",
+    "client-tracking"
+  ],
+  "author": "Nada Mohamed",
+  "license": "MIT",
+  "type": "commonjs"
+}
